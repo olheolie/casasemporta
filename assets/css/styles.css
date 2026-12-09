@@ -1,0 +1,138 @@
+/* =========================================================
+   BASE & ARCHITECTURAL GRID
+   ========================================================= */
+:root {
+  --grid-line: rgba(255, 255, 255, 0.065);
+  --magenta: #FF00CC;
+  --orchid: #D946EF;
+  --kinetic: #F97316;
+}
+
+html, body {
+  background-color: #09090B;
+  color: #F4F4F5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Grade arquitetônica sutil atravessando todo o layout */
+.arch-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+@media (max-width: 768px) {
+  .arch-grid {
+    background-size: 56px 56px;
+  }
+}
+
+/* Glow magenta no topo do Hero */
+.hero-magenta-glow {
+  background: radial-gradient(
+    ellipse 85% 48% at 50% -10%,
+    rgba(255, 0, 204, 0.42) 0%,
+    rgba(217, 70, 239, 0.16) 42%,
+    rgba(9, 9, 11, 0) 78%
+  );
+}
+
+/* =========================================================
+   MARQUEE INFINITO ("STILL IN MOTION")
+   ========================================================= */
+.marquee-wrapper {
+  overflow: hidden;
+  display: flex;
+  user-select: none;
+}
+
+.marquee-track {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  white-space: nowrap;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* =========================================================
+   ÍNDICE TIPOGRÁFICO CINÉTICO
+   ========================================================= */
+.index-link {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              color 0.3s ease,
+              text-shadow 0.35s ease;
+}
+
+.index-link:hover,
+.index-link:focus-visible {
+  color: #FFFFFF;
+  text-shadow: 0 0 28px rgba(255, 0, 204, 0.65), 0 0 8px rgba(255, 255, 255, 0.45);
+}
+
+.index-link-left:hover {
+  transform: translateX(18px);
+}
+
+.index-link-right:hover {
+  transform: translateX(-18px);
+}
+
+/* =========================================================
+   REVEAL ON SCROLL (IntersectionObserver)
+   ========================================================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================================
+   DUOTONE / EDITORIAL IMAGE HOVER
+   ========================================================= */
+.editorial-photo {
+  filter: grayscale(100%) contrast(1.18);
+  transition: filter 0.5s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .editorial-photo {
+  filter: grayscale(0%) contrast(1.06) saturate(1.12);
+  transform: scale(1.04);
+}
+
+/* Acessibilidade: foco visível */
+:focus-visible {
+  outline: 2px solid #FF00CC;
+  outline-offset: 3px;
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090B;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D946EF;
+}
