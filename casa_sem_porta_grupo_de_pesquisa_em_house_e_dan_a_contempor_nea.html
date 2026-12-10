@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Casa Sem Porta — Grupo de Pesquisa em House e Dança Contemporânea</title>
-  <meta name="description" content="Entre. A Casa tá sempre aberta. Grupo de pesquisa em house dance e dança contemporânea." />
+  <title>CASASEMPORTA — Grupo de Pesquisa em House e Dança Contemporânea</title>
+  <meta name="description" content="Entre. O Casa tá sempre aberta. Grupo de pesquisa em house dance e dança contemporânea." />
 
   <!-- Google Fonts: Syne (Display), Space Mono (Editorial/Tech), Silkscreen (Pixel Marquee), Inter (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 
-<body class="font-sans text-zinc-100 bg-obsidian arch-grid selection:bg-magenta selection:text-white">
+<body class="font-sans text-zinc-100 bg-obsidian arch-grid selection:bg-magenta selection:text-white overflow-x-hidden">
 
   <!-- =========================================================
        1. HEADER / NAVBAR FIXA RESPONSIVA
@@ -41,36 +41,29 @@
         </svg>
       </button>
 
-      <!-- Logo Wireframe Casa Sem Porta (Centro no mobile, Esquerda no desktop) -->
-      <a href="#hero" class="flex items-center gap-3 group focus-visible:rounded-lg" aria-label="Casa Sem Porta - Início">
-        <svg class="w-10 h-9 text-white group-hover:text-magenta transition-colors duration-300" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <!-- Ecos em perspectiva da Casa Sem Porta -->
-          <path d="M22 14L38 4L54 14V44H22V14Z" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"/>
-          <path d="M18 16L34 6L50 16V46H18V16Z" stroke="currentColor" stroke-opacity="0.38" stroke-width="1"/>
-          <path d="M14 18L30 8L46 18V48H14V18Z" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.1"/>
-          <!-- Fachada frontal sem porta (vão aberto) -->
-          <path d="M10 20L26 10L42 20V50H32V33H20V50H10V20Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-          <!-- Linhas cinéticas de fuga -->
-          <line x1="26" y1="10" x2="38" y2="4" stroke="currentColor" stroke-opacity="0.5" stroke-width="1"/>
-          <line x1="42" y1="20" x2="54" y2="14" stroke="currentColor" stroke-opacity="0.5" stroke-width="1"/>
-          <line x1="42" y1="50" x2="54" y2="44" stroke="currentColor" stroke-opacity="0.5" stroke-width="1"/>
-        </svg>
-        <span class="hidden sm:inline-block font-display font-extrabold tracking-tight text-sm uppercase leading-none">
-          Casa Sem Porta
+      <!-- Logo CASASEMPORTA (Centro no mobile, Esquerda no desktop) -->
+      <a href="#hero" class="flex items-center gap-3 group focus-visible:rounded-lg" aria-label="CASASEMPORTA - Início">
+        <img
+          src="assets/img/logo-casa-sem-porta.png"
+          alt="Logo CASASEMPORTA"
+          class="h-9 sm:h-10 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80"
+        />
+        <span class="hidden sm:inline-block font-display font-extrabold tracking-widest text-sm uppercase leading-none">
+          CASASEMPORTA
         </span>
       </a>
 
-      <!-- Desktop: Link Central "Nossa História" + Acesso Rápido -->
+      <!-- Desktop: Link Central "Quem Somos" + Acesso Rápido -->
       <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-1 xl:gap-2">
         <a href="#historia" class="nav-link px-3.5 py-2 rounded-full font-display font-bold text-xs xl:text-sm tracking-wide text-white bg-white/10 hover:bg-magenta/20 hover:text-white border border-white/10 transition-all">
-          Nossa História
+          Quem Somos
         </a>
         <span class="text-white/20 px-1 select-none">/</span>
         <a href="#procedimentos" class="nav-link px-3 py-2 rounded-lg font-mono text-xs uppercase tracking-wider text-zinc-400 hover:text-white transition-colors">Procedimentos</a>
         <a href="#direcao" class="nav-link px-3 py-2 rounded-lg font-mono text-xs uppercase tracking-wider text-zinc-400 hover:text-white transition-colors">Direção</a>
         <a href="#criacoes" class="nav-link px-3 py-2 rounded-lg font-mono text-xs uppercase tracking-wider text-zinc-400 hover:text-white transition-colors">Criações</a>
-        <a href="#fotos" class="nav-link px-3 py-2 rounded-lg font-mono text-xs uppercase tracking-wider text-zinc-400 hover:text-white transition-colors">Fotos</a>
-        <a href="#corpo-de-baile" class="nav-link px-3 py-2 rounded-lg font-mono text-xs uppercase tracking-wider text-zinc-400 hover:text-white transition-colors">Corpo de Baile</a>
+        <a href="#fotos" class="nav-link px-3 py-2 rounded-lg font-mono text-xs uppercase tracking-wider text-zinc-400 hover:text-white transition-colors">Galeria</a>
+        <a href="#corpo-de-baile" class="nav-link px-3 py-2 rounded-lg font-mono text-xs uppercase tracking-wider text-zinc-400 hover:text-white transition-colors">Artistas</a>
         <a href="#contato" class="nav-link px-3 py-2 rounded-lg font-mono text-xs uppercase tracking-wider text-zinc-400 hover:text-white transition-colors">Contato</a>
       </nav>
 
@@ -79,7 +72,7 @@
         href="https://instagram.com"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Instagram da Casa Sem Porta"
+        aria-label="Instagram do CASASEMPORTA"
         class="p-2.5 rounded-xl border border-white/15 bg-white/5 text-zinc-200 hover:text-magenta hover:border-magenta/60 hover:bg-magenta/10 transition-all"
       >
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
@@ -95,15 +88,15 @@
   <div
     id="mobile-overlay"
     aria-hidden="true"
-    class="fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-xl flex flex-col justify-between p-6 sm:p-10 opacity-0 pointer-events-none transition-all duration-300"
+    class="fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-xl flex flex-col justify-between p-5 sm:p-10 overflow-y-auto overflow-x-hidden opacity-0 pointer-events-none transition-all duration-300"
   >
-    <div class="flex items-center justify-between border-b border-white/10 pb-5">
-      <span class="font-mono text-xs uppercase tracking-widest text-magenta">[ MENU // CASA SEM PORTA ]</span>
+    <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-5 shrink-0">
+      <span class="font-mono text-[11px] sm:text-xs uppercase tracking-widest text-magenta">[ MENU // CASASEMPORTA ]</span>
       <button
         id="close-mobile-menu"
         type="button"
         aria-label="Fechar menu"
-        class="p-2.5 rounded-xl border border-white/15 text-zinc-200 hover:text-white hover:border-magenta transition-colors"
+        class="p-2.5 rounded-xl border border-white/15 text-zinc-200 hover:text-white hover:border-magenta transition-colors shrink-0"
       >
         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -111,31 +104,31 @@
       </button>
     </div>
 
-    <nav class="flex flex-col gap-3 my-auto py-6" aria-label="Menu mobile">
-      <a href="#historia" class="mobile-nav-link font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-white hover:text-magenta transition-colors flex items-baseline gap-4">
-        <span class="font-mono text-xs text-magenta">00</span> Nossa História
+    <nav class="flex flex-col gap-3 sm:gap-4 my-auto py-6 w-full" aria-label="Menu mobile">
+      <a href="#historia" class="mobile-nav-link font-display font-extrabold text-[clamp(1.125rem,5.2vw,2.5rem)] leading-tight uppercase tracking-tight text-white hover:text-magenta transition-colors flex items-baseline gap-3 sm:gap-4 min-w-0">
+        <span class="font-mono text-xs text-magenta shrink-0">00</span><span>Quem Somos</span>
       </a>
-      <a href="#procedimentos" class="mobile-nav-link font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-4">
-        <span class="font-mono text-xs text-zinc-500">01</span> Procedimentos
+      <a href="#procedimentos" class="mobile-nav-link font-display font-extrabold text-[clamp(1.125rem,5.2vw,2.5rem)] leading-tight uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-3 sm:gap-4 min-w-0">
+        <span class="font-mono text-xs text-zinc-500 shrink-0">01</span><span>Procedimentos</span>
       </a>
-      <a href="#direcao" class="mobile-nav-link font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-4">
-        <span class="font-mono text-xs text-zinc-500">02</span> Direção
+      <a href="#direcao" class="mobile-nav-link font-display font-extrabold text-[clamp(1.125rem,5.2vw,2.5rem)] leading-tight uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-3 sm:gap-4 min-w-0">
+        <span class="font-mono text-xs text-zinc-500 shrink-0">02</span><span>Direção</span>
       </a>
-      <a href="#criacoes" class="mobile-nav-link font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-4">
-        <span class="font-mono text-xs text-zinc-500">03</span> Criações
+      <a href="#criacoes" class="mobile-nav-link font-display font-extrabold text-[clamp(1.125rem,5.2vw,2.5rem)] leading-tight uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-3 sm:gap-4 min-w-0">
+        <span class="font-mono text-xs text-zinc-500 shrink-0">03</span><span>Criações</span>
       </a>
-      <a href="#fotos" class="mobile-nav-link font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-4">
-        <span class="font-mono text-xs text-zinc-500">04</span> Fotos
+      <a href="#fotos" class="mobile-nav-link font-display font-extrabold text-[clamp(1.125rem,5.2vw,2.5rem)] leading-tight uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-3 sm:gap-4 min-w-0">
+        <span class="font-mono text-xs text-zinc-500 shrink-0">04</span><span>Galeria</span>
       </a>
-      <a href="#corpo-de-baile" class="mobile-nav-link font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-4">
-        <span class="font-mono text-xs text-zinc-500">05</span> Corpo de Baile
+      <a href="#corpo-de-baile" class="mobile-nav-link font-display font-extrabold text-[clamp(1.125rem,5.2vw,2.5rem)] leading-tight uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-3 sm:gap-4 min-w-0">
+        <span class="font-mono text-xs text-zinc-500 shrink-0">05</span><span>Artistas</span>
       </a>
-      <a href="#contato" class="mobile-nav-link font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-4">
-        <span class="font-mono text-xs text-zinc-500">06</span> Contato
+      <a href="#contato" class="mobile-nav-link font-display font-extrabold text-[clamp(1.125rem,5.2vw,2.5rem)] leading-tight uppercase tracking-tight text-zinc-300 hover:text-magenta transition-colors flex items-baseline gap-3 sm:gap-4 min-w-0">
+        <span class="font-mono text-xs text-zinc-500 shrink-0">06</span><span>Contato</span>
       </a>
     </nav>
 
-    <div class="flex items-center justify-between border-t border-white/10 pt-5 font-mono text-xs text-zinc-400">
+    <div class="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-5 font-mono text-[11px] sm:text-xs text-zinc-400 shrink-0">
       <span>HOUSE &amp; DANÇA CONTEMPORÂNEA</span>
       <span class="text-kinetic">STILL IN MOTION</span>
     </div>
@@ -169,7 +162,7 @@
             </h1>
 
             <p class="text-base sm:text-lg text-zinc-300 max-w-xl leading-relaxed font-light">
-              Grupo de pesquisa em <strong class="text-white font-medium">house dance </strong> e <strong class="text-white font-medium">dança contemporânea</strong>. Investigamos o corpo-arquivo, o pulso do club e a arquitetura efêmera do encontro.
+              Grupo de pesquisa em <strong class="text-white font-medium">house dance </strong> e <strong class="text-white font-medium">dança contemporânea</strong>. Utilizando a dança como processo investigativo, espaço de escuta, transformação e criação.
             </p>
               <div class="inline-flex items-center gap-1">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="220 219 615 602" class="w-6 h-6">
@@ -211,7 +204,7 @@
           </div>
 
           
-          <!-- Coluna Direita: Canvas 3D Interativo da Casa Sem Porta -->
+          <!-- Coluna Direita: Canvas 3D Interativo da CASASEMPORTA -->
           <div class="lg:col-span-6 xl:col-span-6 relative">
             <div class="relative rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.04] to-black/60 p-3 sm:p-4 overflow-hidden">
               <!-- Etiquetas técnicas de canto -->
@@ -221,7 +214,7 @@
               </div> -->
               <!-- Container responsivo do Canvas -->
               <div id="hero-canvas-container" class="relative w-full h-[290px] sm:h-[360px] lg:h-[430px] rounded-xl overflow-hidden bg-obsidian/70">
-                <canvas id="houseCanvas" class="block w-full h-full cursor-crosshair" aria-label="Ilustração interativa 3D em wireframe da Casa Sem Porta"></canvas>
+                <canvas id="houseCanvas" class="block w-full h-full cursor-crosshair" aria-label="Ilustração interativa 3D em wireframe do CASASEMPORTA"></canvas>
               </div>
               <div class="flex items-center justify-between font-mono text-[10px] text-zinc-500 px-2 pt-2">
                 <!-- <span>SEM PORTA // PASSAGEM CONTÍNUA</span> -->
@@ -238,7 +231,7 @@
           <div class="marquee-track font-pixel text-xl sm:text-2xl md:text-3xl tracking-wider text-white">
             <span class="mx-6">STILL IN MOTION</span>
             <span class="text-magenta">•</span>
-            <span class="mx-6">CASA SEM PORTA</span>
+            <span class="mx-6">CASASEMPORTA</span>
             <span class="text-kinetic">•</span>
             <span class="mx-6">HOUSE DANCE</span>
             <span class="text-magenta">•</span>
@@ -252,7 +245,7 @@
           <!-- <div class="marquee-track font-pixel text-xl sm:text-2xl md:text-3xl tracking-wider text-white">
             <span class="mx-6">STILL IN MOTION</span>
             <span class="text-magenta">•</span>
-            <span class="mx-6">CASA SEM PORTA</span>
+            <span class="mx-6">CASASEMPORTA</span>
             <span class="text-kinetic">•</span>
             <span class="mx-6">HOUSE DANCE</span>
             <span class="text-magenta">•</span>
@@ -270,7 +263,7 @@
     <!-- =========================================================
          3. ÍNDICE TIPOGRÁFICO ESCALONADO INTERATIVO
          ========================================================= -->
-    <section id="indice" aria-label="Índice visual do site" class="relative py-16 sm:py-24 lg:py-32 border-b border-white/10 bg-graphite/60">
+    <section id="indice" aria-label="Índice visual do site" class="relative py-16 sm:py-24 lg:py-32 border-b border-white/10 bg-graphite/60 overflow-x-hidden">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
         <div class="flex items-center justify-between mb-12 lg:mb-16 font-mono text-xs text-zinc-400">
           <span>[ MAPA DE NAVEGAÇÃO // 01—05 ]</span>
@@ -279,9 +272,9 @@
         <div class="flex flex-col space-y-8 sm:space-y-12 lg:space-y-14">
           <!-- 01 DIREÇÃO (Esquerda) -->
           <div class="flex justify-start reveal">
-            <a href="#direcao" class="index-link index-link-left group inline-flex items-baseline gap-3 sm:gap-5">
-              <span class="font-mono text-xs sm:text-sm text-magenta opacity-70 group-hover:opacity-100">01</span>
-              <span class="font-display font-extrabold uppercase tracking-tight text-4xl sm:text-6xl lg:text-7xl xl:text-8xl text-zinc-100">
+            <a href="#direcao" class="index-link index-link-left group inline-flex items-baseline gap-2.5 sm:gap-5 max-w-full">
+              <span class="font-mono text-xs sm:text-sm text-magenta opacity-70 group-hover:opacity-100 shrink-0">01</span>
+              <span class="font-display font-extrabold uppercase tracking-tight text-[clamp(1.65rem,8vw,2.75rem)] sm:text-6xl lg:text-7xl xl:text-8xl leading-none text-zinc-100">
                 DIREÇÃO
               </span>
             </a>
@@ -289,66 +282,68 @@
 
           <!-- 02 CRIAÇÕES (Direita) -->
           <div class="flex justify-end reveal">
-            <a href="#criacoes" class="index-link index-link-right group inline-flex items-baseline gap-3 sm:gap-5 text-right">
-              <span class="font-display font-extrabold uppercase tracking-tight text-4xl sm:text-6xl lg:text-7xl xl:text-8xl text-zinc-100">
+            <a href="#criacoes" class="index-link index-link-right group inline-flex items-baseline gap-2.5 sm:gap-5 text-right max-w-full">
+              <span class="font-display font-extrabold uppercase tracking-tight text-[clamp(1.65rem,8vw,2.75rem)] sm:text-6xl lg:text-7xl xl:text-8xl leading-none text-zinc-100">
                 CRIAÇÕES
               </span>
-              <span class="font-mono text-xs sm:text-sm text-kinetic opacity-70 group-hover:opacity-100">02</span>
+              <span class="font-mono text-xs sm:text-sm text-kinetic opacity-70 group-hover:opacity-100 shrink-0">02</span>
             </a>
           </div>
 
           <!-- 03 FOTOS (Esquerda deslocada) -->
           <div class="flex justify-start sm:pl-12 lg:pl-28 reveal">
-            <a href="#fotos" class="index-link index-link-left group inline-flex items-baseline gap-3 sm:gap-5">
-              <span class="font-mono text-xs sm:text-sm text-magenta opacity-70 group-hover:opacity-100">03</span>
-              <span class="font-display font-extrabold uppercase tracking-tight text-4xl sm:text-6xl lg:text-7xl xl:text-8xl text-zinc-100">
-                FOTOS
+            <a href="#fotos" class="index-link index-link-left group inline-flex items-baseline gap-2.5 sm:gap-5 max-w-full">
+              <span class="font-mono text-xs sm:text-sm text-magenta opacity-70 group-hover:opacity-100 shrink-0">03</span>
+              <span class="font-display font-extrabold uppercase tracking-tight text-[clamp(1.65rem,8vw,2.75rem)] sm:text-6xl lg:text-7xl xl:text-8xl leading-none text-zinc-100">
+                GALERIA
               </span>
             </a>
           </div>
-
+          
+          
           <!-- 04 CONTATO (Direita) -->
           <div class="flex justify-end sm:pr-6 lg:pr-16 reveal">
-            <a href="#contato" class="index-link index-link-right group inline-flex items-baseline gap-3 sm:gap-5 text-right">
-              <span class="font-display font-extrabold uppercase tracking-tight text-4xl sm:text-6xl lg:text-7xl xl:text-8xl text-zinc-100">
+            <a href="#contato" class="index-link index-link-right group inline-flex items-baseline gap-2.5 sm:gap-5 text-right max-w-full">
+              <span class="font-display font-extrabold uppercase tracking-tight text-[clamp(1.65rem,8vw,2.75rem)] sm:text-6xl lg:text-7xl xl:text-8xl leading-none text-zinc-100">
                 CONTATO
               </span>
-              <span class="font-mono text-xs sm:text-sm text-kinetic opacity-70 group-hover:opacity-100">04</span>
+              <span class="font-mono text-xs sm:text-sm text-kinetic opacity-70 group-hover:opacity-100 shrink-0">04</span>
             </a>
           </div>
-
-          <!-- 05 CORPO DE BAILE (Esquerda) -->
+          
+          <!-- 05 ARTISTAS (Esquerda) -->
           <div class="flex justify-start reveal">
-            <a href="#corpo-de-baile" class="index-link index-link-left group inline-flex items-baseline gap-3 sm:gap-5">
-              <span class="font-mono text-xs sm:text-sm text-magenta opacity-70 group-hover:opacity-100">05</span>
-              <span class="font-display font-extrabold uppercase tracking-tight text-4xl sm:text-6xl lg:text-7xl xl:text-8xl text-zinc-100">
-                CORPO DE BAILE
+            <a href="#corpo-de-baile" class="index-link index-link-left group inline-flex items-baseline gap-2.5 sm:gap-5 max-w-full">
+              <span class="font-mono text-xs sm:text-sm text-magenta opacity-70 group-hover:opacity-100 shrink-0">05</span>
+              <span class="font-display font-extrabold uppercase tracking-tight text-[clamp(1.65rem,8vw,2.75rem)] sm:text-6xl lg:text-7xl xl:text-8xl leading-none text-zinc-100">
+                Artistas
               </span>
             </a>
           </div>
+          
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         4. NOSSA HISTÓRIA & PROCEDIMENTOS DE PESQUISA
+         4. Quem Somos & PROCEDIMENTOS DE PESQUISA
          ========================================================= -->
     <section id="historia" class="py-20 lg:py-28 border-b border-white/10">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-        <!-- Manifesto Nossa História -->
+        <!-- Manifesto Quem Somos -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start mb-20 reveal">
           <div class="lg:col-span-5">
             <span class="font-mono text-xs uppercase tracking-widest text-magenta block mb-3">[ 00 // MANIFESTO ]</span>
             <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-white leading-tight">
-              Nossa História
+              Quem Somos
             </h2>
           </div>
           <div class="lg:col-span-7 space-y-5 text-zinc-300 text-base sm:text-lg leading-relaxed">
             <p>
-              A <strong class="text-white">Casa Sem Porta</strong> nasce da fricção entre a pista de dança e a sala de ensaio. Investigamos como o <em>jacking</em>, o <em>footwork</em> e a improvisação coletiva da cultura <strong class="text-white">House</strong> atravessam a escuta somática, o peso e a dramaturgia espacial da <strong class="text-white">Dança Contemporânea</strong>.
+              Oi! Somos <strong class="text-white">CASASEMPORTA</strong> Um grupo de pesquisa em dança que parte da curiosidade pela intersecção entre as danças urbanas, mais especificamente <strong class="text-white">House Dance</strong>, e a <strong class="text-white">Dança Contemporânea</strong> como ferramentas de criação. Sem nos limitarmos a uma linguagem ou estética específica, nosso interesse está na dança como processo investigativo, espaço de escuta e transformação.
             </p>
             <p class="text-zinc-400">
-              Não temos porta porque nossa arquitetura é feita de passagem: corpos que entram em estado de roda, desmontam hierarquias cênicas e transformam o ritmo em ferramenta de pesquisa poética e política.
+             O house é o nosso corpo, nosso chão. O encontro, e as portas estão sempre abertas para o que ainda não sabemos.
             </p>
           </div>
         </div>
@@ -356,9 +351,9 @@
         <!-- Bloco de Procedimentos -->
         <div id="procedimentos" class="scroll-mt-24 pt-6">
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
-            <div>
+            <div class="min-w-0">
               <span class="font-mono text-xs uppercase tracking-widest text-kinetic block mb-2">[ METODOLOGIA EM LAB ]</span>
-              <h3 class="font-display font-extrabold text-2xl sm:text-4xl uppercase tracking-tight text-white">
+              <h3 class="font-display font-extrabold text-[clamp(1.2rem,5.6vw,2.25rem)] sm:text-4xl leading-tight uppercase tracking-tight text-white">
                 Procedimentos de Pesquisa
               </h3>
             </div>
@@ -387,22 +382,22 @@
 
               <button
                 type="button"
-                class="proc-toggle w-full text-left p-6 sm:p-8 flex items-center justify-between gap-4 relative z-10"
+                class="proc-toggle w-full text-left p-4 sm:p-8 flex items-center justify-between gap-3 sm:gap-4 relative z-10"
                 aria-expanded="true"
               >
-                <div>
-                  <span class="font-mono text-xs text-magenta uppercase tracking-widest">LAB // 01 — EM DESTAQUE</span>
-                  <h4 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">Procedimento 1</h4>
+                <div class="min-w-0 flex-1">
+                  <span class="font-mono text-[11px] sm:text-xs text-magenta uppercase tracking-widest">LAB // 01 — EM DESTAQUE</span>
+                  <h4 class="font-display font-extrabold text-[clamp(1.05rem,4.6vw,1.5rem)] sm:text-3xl leading-tight text-white mt-1">Procedimento 1</h4>
                   <p class="font-mono text-xs text-zinc-400 mt-1">Escuta do Groove &amp; Arquitetura do Peso</p>
                 </div>
-                <span class="proc-icon shrink-0 w-10 h-10 rounded-full border border-white/15 bg-black/50 flex items-center justify-center text-white transition-transform duration-300 rotate-45">
+                <span class="proc-icon shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/15 bg-black/50 flex items-center justify-center text-white transition-transform duration-300 rotate-45">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
                   </svg>
                 </span>
               </button>
 
-              <div class="proc-content px-6 sm:px-8 pb-7 relative z-10">
+              <div class="proc-content px-4 sm:px-8 pb-6 sm:pb-7 relative z-10">
                 <div class="border-t border-white/10 pt-5 grid grid-cols-1 md:grid-cols-3 gap-6">
                   <div class="md:col-span-2 space-y-3 text-sm sm:text-base text-zinc-300 leading-relaxed">
                     <p>
@@ -413,9 +408,9 @@
                     </p>
                   </div>
                   <div class="space-y-2 font-mono text-xs bg-black/50 border border-white/10 rounded-xl p-4">
-                    <div class="flex justify-between"><span class="text-zinc-500">DURAÇÃO:</span><span class="text-white">120 MIN / SESSÃO</span></div>
-                    <div class="flex justify-between"><span class="text-zinc-500">FOCO:</span><span class="text-magenta">JACKING + SOMÁTICA</span></div>
-                    <div class="flex justify-between"><span class="text-zinc-500">STATUS:</span><span class="text-emerald-400">ATIVO</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">DURAÇÃO:</span><span class="text-white text-right">120 MIN / SESSÃO</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">FOCO:</span><span class="text-magenta text-right">JACKING + SOMÁTICA</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">STATUS:</span><span class="text-emerald-400 text-right">ATIVO</span></div>
                   </div>
                 </div>
               </div>
@@ -443,21 +438,21 @@
 
               <button
                 type="button"
-                class="proc-toggle w-full text-left p-6 sm:p-8 flex items-center justify-between gap-4 relative z-10"
+                class="proc-toggle w-full text-left p-4 sm:p-8 flex items-center justify-between gap-3 sm:gap-4 relative z-10"
                 aria-expanded="false"
               >
-                <div>
-                  <span class="font-mono text-xs text-kinetic uppercase tracking-widest">LAB // 02</span>
-                  <h4 class="font-display font-extrabold text-xl sm:text-2xl text-white mt-1">Procedimento 2 </h4>
+                <div class="min-w-0 flex-1">
+                  <span class="font-mono text-[11px] sm:text-xs text-kinetic uppercase tracking-widest">LAB // 02</span>
+                  <h4 class="font-display font-extrabold text-[clamp(1.05rem,4.6vw,1.5rem)] sm:text-2xl leading-tight text-white mt-1">Procedimento 2</h4>
                   <p class="font-mono text-xs text-zinc-400 mt-1">HOUSE LABIRINTO</p>
                 </div>
-                <span class="proc-icon shrink-0 w-10 h-10 rounded-full border border-white/15 bg-black/50 flex items-center justify-center text-white transition-transform duration-300">
+                <span class="proc-icon shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/15 bg-black/50 flex items-center justify-center text-white transition-transform duration-300">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
                   </svg>
                 </span>
               </button>
-              <div class="proc-content hidden px-6 sm:px-8 pb-7 relative z-10">
+              <div class="proc-content hidden px-4 sm:px-8 pb-6 sm:pb-7 relative z-10">
                 <div class="border-t border-white/10 pt-5 grid grid-cols-1 md:grid-cols-3 gap-6">
                   <div class="md:col-span-2 text-sm sm:text-base text-zinc-300 font-mono leading-relaxed">
                   O House Labirinto é uma experiência de pesquisa em dança que dá continuidade à investigação desenvolvida nas oficinas do House Labirinto, intensificando a relação entre técnica, percepção e criação.
@@ -465,9 +460,9 @@
 
                   </div>
                   <div class="space-y-2 font-mono text-xs bg-black/50 border border-white/10 rounded-xl p-4">
-                    <div class="flex justify-between"><span class="text-zinc-500">DURAÇÃO:</span><span class="text-white">90 MIN / SESSÃO</span></div>
-                    <div class="flex justify-between"><span class="text-zinc-500">FOCO:</span><span class="text-kinetic justify-end"> CRIAÇÃO DE NOVOS CAMINHOS </span></div>
-                    <div class="flex justify-between"><span class="text-zinc-500">STATUS:</span><span class="text-emerald-400">ATIVO</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">DURAÇÃO:</span><span class="text-white text-right">90 MIN / SESSÃO</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">FOCO:</span><span class="text-kinetic text-right">CRIAÇÃO DE NOVOS CAMINHOS</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">STATUS:</span><span class="text-emerald-400 text-right">ATIVO</span></div>
                   </div>
                 </div>
               </div>
@@ -495,31 +490,31 @@
 
               <button
                 type="button"
-                class="proc-toggle w-full text-left p-6 sm:p-8 flex items-center justify-between gap-4 relative z-10"
+                class="proc-toggle w-full text-left p-4 sm:p-8 flex items-center justify-between gap-3 sm:gap-4 relative z-10"
                 aria-expanded="false"
               >
-                <div>
-                  <span class="font-mono text-xs text-orchid uppercase tracking-widest">LAB // 03</span>
-                  <h4 class="font-display font-extrabold text-xl sm:text-2xl text-white mt-1">Procedimento 3 </h4>
+                <div class="min-w-0 flex-1">
+                  <span class="font-mono text-[11px] sm:text-xs text-orchid uppercase tracking-widest">LAB // 03</span>
+                  <h4 class="font-display font-extrabold text-[clamp(1.05rem,4.6vw,1.5rem)] sm:text-2xl leading-tight text-white mt-1">Procedimento 3</h4>
                   <p class="font-mono text-xs text-zinc-400 mt-1">
                     Composição e Improvisação Cênica
                   </p>
                 </div>
-                <span class="proc-icon shrink-0 w-10 h-10 rounded-full border border-white/15 bg-black/50 flex items-center justify-center text-white transition-transform duration-300">
+                <span class="proc-icon shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/15 bg-black/50 flex items-center justify-center text-white transition-transform duration-300">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
                   </svg>
                 </span>
               </button>
-              <div class="proc-content hidden px-6 sm:px-8 pb-7 relative z-10">
+              <div class="proc-content hidden px-4 sm:px-8 pb-6 sm:pb-7 relative z-10">
                 <div class="border-t border-white/10 pt-5 grid grid-cols-1 md:grid-cols-3 gap-6">
                   <div class="md:col-span-2 text-sm sm:text-base text-zinc-300 font-mono leading-relaxed">
                     A partir da conexão, proposição de movimento e estado de prontidão, utilizando sua bagagem corporal e referências, o grupo constrói a cena. A performance surge a medida que são atravessados por estímulos externos e internos, criando dramaturgias únicas.
                   </div>
                   <div class="space-y-2 font-mono text-xs bg-black/50 border border-white/10 rounded-xl p-4">
-                    <div class="flex justify-between"><span class="text-zinc-500">DURAÇÃO:</span><span class="text-white">120 MIN / SESSÃO</span></div>
-                    <div class="flex justify-between"><span class="text-zinc-500">FOCO:</span><span class="text-orchid">CONEXÃO + PERFORMANCE</span></div>
-                    <div class="flex justify-between"><span class="text-zinc-500">STATUS:</span><span class="text-emerald-400">ATIVO</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">DURAÇÃO:</span><span class="text-white text-right">120 MIN / SESSÃO</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">FOCO:</span><span class="text-orchid text-right">CONEXÃO + PERFORMANCE</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-zinc-500">STATUS:</span><span class="text-emerald-400 text-right">ATIVO</span></div>
                   </div>
                 </div>
               </div>
@@ -548,7 +543,7 @@
               data-fallback-src="https://placehold.co/800x960/121212/F4F4F5?text=DIRECAO+CASA+SEM+PORTA"
               class="editorial-photo w-full h-[380px] sm:h-[460px] object-cover object-top"
             />
-            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-magenta/10 opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-white/50 opacity-80 group-hover:opacity-20 transition-opacity pointer-events-none"></div>
             <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between font-mono text-xs text-zinc-200">
               <span>DIREÇÃO &amp; PESQUISA</span>
               <span class="px-2 py-0.5 rounded bg-magenta/80 text-white">HOUSE / CONTEMP</span>
@@ -562,13 +557,16 @@
               <p class="font-mono text-xs uppercase tracking-widest text-kinetic mt-1">Concepção, Direção Geral e Dramaturgia do Movimento</p>
             </div>
 
-            <blockquote class="border-l-2 border-magenta pl-5 py-1 font-display text-xl sm:text-2xl text-zinc-100 leading-snug">
-              “A pista de dança sempre foi um laboratório de sobrevivência e invenção. Levar o House para o diálogo com a cena contemporânea é afirmar que o groove também pensa.”
-            </blockquote>
+            <!-- <blockquote class="border-l-2 border-magenta pl-5 py-1 font-display text-xl sm:text-2xl text-zinc-100 leading-snug">
+              
+            </blockquote> -->
 
             <p class="text-zinc-300 leading-relaxed text-base">
-              Dançarina, performer, professora, coreógrafa e pesquisadora. Iniciou na dança em 2010, e seus estudos na Cultura House em 2017. Integra o grupo Cena 11 Cia. de Dança desde 2019, onde investiga a relação entre danças urbanas e contemporâneas. É na direção do CASASEMPORTA que Bibi Vieira desenvolve e aprofunda sua pesquisa com ênfase em House e Contemporâneo. Aqui são construídas práticas que articulam a House Dance com modos ampliados de pensar e criar dança, a partir da técnica de Percepção Física.
+              <strong class="text-white">Dançarina, performer, professora, coreógrafa e pesquisadora. </strong>Iniciou na dança em 2010, e seus estudos na <strong class="text-white">Cultura House</strong> em 2017. Integra o grupo <strong class="text-white">Cena 11 Cia. de Dança</strong> desde 2019, onde investiga a relação entre danças urbanas e contemporâneas. 
             </p>
+            <p class="text-zinc-300 leading-relaxed text-base">
+              É na direção do <strong class="text-white">CASASEMPORTA</strong> que Bibi Vieira desenvolve e aprofunda sua pesquisa com ênfase em House e Contemporâneo. Aqui são construídas práticas que articulam a House Dance com modos ampliados de pensar e criar dança, a partir da técnica de Percepção Física.
+            </p> 
 
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2 font-mono text-xs">
               <div class="p-4 rounded-xl border border-white/10 bg-black/40">
@@ -630,9 +628,8 @@
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 reveal">
           <div>
             <span class="font-mono text-xs uppercase tracking-widest text-magenta block mb-2">[ 03 // ARQUIVO VISUAL ]</span>
-            <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-white">Fotos</h2>
+            <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-white">Galeria</h2>
           </div>
-          <p class="font-mono text-xs text-zinc-400">CLIQUE NA IMAGEM PARA ABRIR EM TELA CHEIA</p>
         </div>
 
         <!-- Bento Grid Responsivo -->
@@ -643,13 +640,13 @@
     </section>
 
     <!-- =========================================================
-         8. CORPO DE BAILE
+         8. ARTISTAS
          ========================================================= -->
     <section id="corpo-de-baile" class="scroll-mt-20 py-20 lg:py-28 border-b border-white/10">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         <div class="mb-12 reveal">
           <span class="font-mono text-xs uppercase tracking-widest text-kinetic block mb-2">[ 05 // ARTISTAS-PESQUISADORES ]</span>
-          <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-white">Corpo de Baile</h2>
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight text-white">Artistas</h2>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -739,7 +736,7 @@
          ========================================================= -->
     <section id="contato" class="scroll-mt-20 py-20 lg:py-28">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
 
           <!-- Informações Diretas -->
           <div class="lg:col-span-5 space-y-6 reveal">
@@ -762,14 +759,14 @@
               </div>
               <div class="p-4 rounded-xl border border-white/10 bg-surface/60">
                 <span class="text-xs text-zinc-500 block">BASE / RESIDÊNCIA</span>
-                <span class="text-zinc-200">São Paulo — SP / Circulação Nacional</span>
+                <span class="text-zinc-200">Florianópolis — SC / Circulação Nacional</span>
               </div>
             </div>
           </div>
 
           <!-- Formulário Interativo -->
           <div class="lg:col-span-7 reveal">
-            <form id="contact-form" novalidate class="p-6 sm:p-8 rounded-2xl border border-white/15 bg-surface/80 space-y-5">
+            <form id="contact-form" novalidate class="h-full flex flex-col gap-5 p-6 sm:p-8 rounded-2xl border border-white/15 bg-surface/80">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
                   <label for="nome" class="block font-mono text-xs uppercase tracking-wider text-zinc-300 mb-2">Nome *</label>
@@ -811,7 +808,7 @@
                 </select>
               </div>
 
-              <div>
+              <div class="flex-1 flex flex-col">
                 <label for="mensagem" class="block font-mono text-xs uppercase tracking-wider text-zinc-300 mb-2">Mensagem *</label>
                 <textarea
                   id="mensagem"
@@ -819,7 +816,7 @@
                   rows="4"
                   required
                   placeholder="Conte um pouco sobre sua proposta, datas ou interesse..."
-                  class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-white placeholder-zinc-500 focus:border-magenta focus:outline-none transition-colors resize-y"
+                  class="w-full flex-1 min-h-[140px] px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-white placeholder-zinc-500 focus:border-magenta focus:outline-none transition-colors resize-y"
                 ></textarea>
               </div>
 
@@ -828,7 +825,7 @@
 
               <button
                 type="submit"
-                class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-white text-obsidian font-display font-bold text-sm uppercase tracking-wide hover:bg-magenta hover:text-white transition-all"
+                class="w-full sm:w-auto self-center px-8 py-3.5 rounded-xl bg-white text-obsidian font-display font-bold text-sm uppercase tracking-wide hover:bg-magenta hover:text-white transition-all"
               >
                 Enviar Mensagem
               </button>
@@ -843,14 +840,15 @@
   <footer class="border-t border-white/10 bg-black/80 py-10">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-6">
       <div class="flex items-center gap-3">
-        <svg class="w-8 h-7 text-white/80" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M18 16L34 6L50 16V46H18V16Z" stroke="currentColor" stroke-opacity="0.35" stroke-width="1"/>
-          <path d="M10 20L26 10L42 20V50H32V33H20V50H10V20Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-        </svg>
-        <span class="font-display font-bold text-sm uppercase tracking-wider text-zinc-300">Casa Sem Porta</span>
+        <img
+          src="assets/img/logo-casa-sem-porta.png"
+          alt="Logo CASASEMPORTA"
+          class="h-8 w-auto object-contain opacity-90"
+        />
+        <span class="font-display font-bold text-sm uppercase tracking-wider text-zinc-300">CASASEMPORTA</span>
       </div>
       <p class="font-mono text-xs text-zinc-500 text-center sm:text-right">
-        © <span id="current-year"></span> CASA SEM PORTA — GRUPO DE PESQUISA EM HOUSE E DANÇA CONTEMPORÂNEA.
+        © <span id="current-year"></span> CASASEMPORTA — GRUPO DE PESQUISA EM HOUSE E DANÇA CONTEMPORÂNEA.
       </p>
     </div>
   </footer>

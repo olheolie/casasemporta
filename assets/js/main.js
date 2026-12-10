@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('current-year').textContent = new Date().getFullYear();
 
   /* ---------------------------------------------------------
-     1. CANVAS INTERATIVO 3D: CASA SEM PORTA (WIREFRAME + ECOS)
+     1. CANVAS INTERATIVO 3D: CASASEMPORTA (WIREFRAME + ECOS)
      --------------------------------------------------------- */
   // const canvas = document.getElementById('houseCanvas');
   // const container = document.getElementById('hero-canvas-container');
@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
   //   }
   // }, { passive: true });
 
-  // // Desenha uma camada da Casa Sem Porta (vão central aberto)
+  // // Desenha uma camada da CASASEMPORTA (vão central aberto)
   // function drawHouseFrame(cx, cy, scale, strokeStyle, lineWidth) {
   //   const w = 130 * scale;
   //   const h = 110 * scale;
@@ -182,7 +182,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let pointerActive = false;
       let time = 0;
 
-      // Matriz voxelizada da Casa Sem Porta (22 colunas x 22 fileiras)
+      // Matriz voxelizada da CASASEMPORTA (22 colunas x 22 fileiras)
       const COLS = 22;
       const ROOF_ROWS = 11;
       const WALL_ROWS = 11;
@@ -522,7 +522,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Still in Motion (Estudo #02)',
       synopsis: 'Obra audiovisual gravada em galpão industrial que investiga o rastro do movimento em câmera lenta e estrobo.',
       credits: {
-        'Direção de Movimento': 'Casa Sem Porta',
+        'Direção de Movimento': 'CASASEMPORTA',
         'Fotografia': 'Clara Mendes',
         'Edição': 'Caio Ferraz',
         'Som': 'DJ Tainá Moura',
@@ -538,7 +538,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Casa Aberta: Jacking & Somática',
       synopsis: 'Ciclo mensal de práticas abertas investigando a escuta do chão, respiração e improvisação em roda.',
       credits: {
-        'Mediação': 'Corpo de Baile Casa Sem Porta',
+        'Mediação': 'Artistas CASASEMPORTA',
         'Público': 'Aberto a todos os níveis',
         'Periodicidade': 'Último sábado do mês',
         'Local': 'Residência Vila Madalena'
@@ -552,7 +552,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Sem Fechadura',
       synopsis: 'Intervenção urbana para praças e galerias onde o público decide as entradas e saídas da roda coreográfica.',
       credits: {
-        'Concepção': 'Casa Sem Porta',
+        'Concepção': 'CASASEMPORTA',
         'Intérpretes': 'Elenco Completo',
         'Duração': '40 minutos',
         'Classificação': 'Livre'
@@ -694,7 +694,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       src: 'https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=900&q=80',
       caption: 'Cypher de encerramento — Lab Casa Aberta',
-      credit: 'Foto: Acervo Casa Sem Porta // 2025',
+      credit: 'Foto: Acervo CASASEMPORTA // 2025',
       span: ''
     },
     {
